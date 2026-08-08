@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I Wish</title>
+  
+  <!-- Google Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 10%, #2e0854, #0d021a);
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Inter', sans-serif;
+      color: #ffffff;
+      position: relative;
+      padding: 2rem 1rem;
+    }
+
+    /* Ambient Lighting Background Effect matching Index and Letter */
+    body::before {
+      content: '';
+      position: fixed;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(255, 75, 145, 0.2) 0%, rgba(0, 0, 0, 0) 70%);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Glassmorphism Wish Container */
+    .letter-container {
+      position: relative;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 28px;
+      padding: 3rem 2.5rem;
+      max-width: 760px;
+      width: 100%;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4),
+                  inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      margin: 2rem 0;
+    }
+
+    .letter-header {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 2rem;
+      background: linear-gradient(135deg, #ff99f8, #ff4b91);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -0.5px;
+    }
+
+    .message {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: rgba(255, 255, 255, 0.9);
+      white-space: pre-line; /* Preserves explicit line breaks */
+      text-align: justify;
+    }
+
+    /* Highlighting specific heartfelt thoughts */
+    .highlight {
+      color: #ff69b4;
+      font-weight: 500;
+    }
+
+    /* Back Navigation Button */
+    .btn-back {
+      position: relative;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      cursor: pointer;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .btn-back:hover {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 75, 145, 0.4);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(255, 75, 145, 0.15);
+    }
+
+    /* Floating Petals Effect */
+    .flower {
+      position: fixed;
+      top: -10vh;
+      font-size: 1.5rem;
+      pointer-events: none;
+      z-index: 1;
+      animation: fall linear forwards;
+      filter: drop-shadow(0 0 5px rgba(255, 182, 193, 0.3));
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(115vh) rotate(360deg);
+        opacity: 0.1;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .letter-container {
+        padding: 2rem 1.5rem;
+      }
+      .letter-header {
+        font-size: 1.6rem;
+      }
+      .message {
+        font-size: 0.95rem;
+        line-height: 1.7;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Glassmorphic Letter Container -->
+  <div class="letter-container">
+    <h1 class="letter-header">Someday, Just You And Me</h1>
+    
+    <div class="message">Do you know how much I want to really know you? Not just from afar, not just as the person I admire in silence, but up close to the point that even a simple friendly date, or even a “stranger date,” would be enough for me. I imagine us sitting in a café, talking about random things, laughing at silly stories, and just enjoying each other’s company until we get tired of talking. I want to hear your thoughts, your dreams, even the little things that make you smile. But of course, I don’t have the courage to ask you.
+
+    There were so many times I wanted to reach out, to start a conversation, but I stopped myself. I was scared of what your friends might think, scared they’d judge me or tease me if they found out. It feels like they know everything about you, and I’m just this shadow hiding in the background. That’s why I stayed quiet. That’s why I’m writing this instead of saying it out loud. I’m sorry if I had to use a random account just to confess. I just couldn’t bring myself to admit this to you directly.
+
+    I hope that <span class="highlight">someday, we’ll get the chance to bond</span> just you and me. And if you ever do figure out who I am, I hope you’ll keep it between us. Please don’t tell anyone, because honestly, I’m too shy and I don't want the distance between us to grow even more.
+
+    Every time you recite in class, every time you report, I silently cheer for you. I admire the way you speak, the confidence you show, even when you’re nervous. And when I see you frustrated or annoyed, I just want to comfort you, to give you a hug, even if that sounds over the top. It’s hard to like someone who already has so many admirers, someone who feels so far out of reach. But I can’t help it you’ve become someone really special to me.
+
+    I also want to say this I hope this stays between us. Just you and me. I don’t think I could handle the teasing or bullying if others found out. You have so many people around you, so many who look out for you, and here I am just someone ordinary, someone who feels like you’re way too high above me. That’s why I’m scared.
+
+    But maybe someday, we’ll know each other better. Maybe someday, it’ll just be the two of us who share this secret. I imagine us walking together, talking about life, sharing jokes, and realizing that we’re not so different after all. I imagine us laughing until our stomachs hurt, or sitting in silence but still feeling comfortable because we’re together.
+
+    You don’t know it, but you’ve already made such a big impact on me. You inspire me to study harder, to push myself, because I tell myself that if I want to reach you, I need to keep up. You make me want to be better, not just for you but for myself too. And even if you never know who I am, even if this stays a secret forever, I’ll still be grateful for the way you’ve unknowingly changed me.
+
+    So here it is my corny essay, my awkward confession. Maybe it won’t mean much to you, maybe it’ll just be something you read once and forget. But for me, it means everything. Because at least now, you know. At least now, I’ve said what I’ve been keeping in my heart all this time.</div>
+  </div>
+
+  <!-- Back Button pointing to index.html -->
+  <a href="index.html" class="btn-back">
+    <span>←</span> Return Home
+  </a>
+
+  <script>
+    // Falling Petals System matching the landing page and letter page
+    function createFlower() {
+      const flower = document.createElement("div");
+      flower.className = "flower";
+      
+      const petals = ["🌸", "✨", "🌺"];
+      flower.innerHTML = petals[Math.floor(Math.random() * petals.length)];
+      
+      flower.style.left = Math.random() * 100 + "vw";
+      
+      const duration = 5 + Math.random() * 5;
+      flower.style.animationDuration = duration + "s";
+      
+      document.body.appendChild(flower);
+      
+      setTimeout(() => {
+        flower.remove();
+      }, duration * 1000);
+    }
+
+    setInterval(createFlower, 500);
+  </script>
+</body>
+</html>

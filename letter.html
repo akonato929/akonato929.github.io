@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Letter for You</title>
+  
+  <!-- Google Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 10%, #2e0854, #0d021a);
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Inter', sans-serif;
+      color: #ffffff;
+      position: relative;
+      padding: 2rem 1rem;
+    }
+
+    /* Ambient Lighting Background Effect matching Index */
+    body::before {
+      content: '';
+      position: fixed;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(255, 75, 145, 0.2) 0%, rgba(0, 0, 0, 0) 70%);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Glassmorphism Letter Container */
+    .letter-container {
+      position: relative;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 28px;
+      padding: 3rem 2.5rem;
+      max-width: 760px;
+      width: 100%;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4),
+                  inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      margin: 2rem 0;
+    }
+
+    .letter-header {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 2rem;
+      background: linear-gradient(135deg, #ff99f8, #ff4b91);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -0.5px;
+    }
+
+    .message {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: rgba(255, 255, 255, 0.9);
+      white-space: pre-line; /* Preserves explicit line breaks */
+      text-align: justify;
+    }
+
+    /* Styled emphasizing for special sentiments */
+    .highlight {
+      color: #ff69b4;
+      font-weight: 500;
+    }
+
+    /* Back Navigation Button */
+    .btn-back {
+      position: relative;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      cursor: pointer;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .btn-back:hover {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 75, 145, 0.4);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(255, 75, 145, 0.15);
+    }
+
+    /* Floating Petals Effect */
+    .flower {
+      position: fixed;
+      top: -10vh;
+      font-size: 1.5rem;
+      pointer-events: none;
+      z-index: 1;
+      animation: fall linear forwards;
+      filter: drop-shadow(0 0 5px rgba(255, 182, 193, 0.3));
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(115vh) rotate(360deg);
+        opacity: 0.1;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .letter-container {
+        padding: 2rem 1.5rem;
+      }
+      .letter-header {
+        font-size: 1.6rem;
+      }
+      .message {
+        font-size: 0.95rem;
+        line-height: 1.7;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Glassmorphic Letter Container -->
+  <div class="letter-container">
+    <h1 class="letter-header">A Secret Left In The Air</h1>
+    
+    <div class="message">Hi, good morning or good evening. I don’t really know what time you’ll read this, but I just want to say something I’ve been keeping inside for a long time. Honestly, you don’t know who I am, and maybe you’ll never figure it out, but since the very first day of class, I’ve had a crush on you. Imagine that from day one until now, a whole year has passed, and I’ve liked you all this time without anyone noticing.
+
+    Back then, one of my friends liked you too, so I stayed quiet. I thought it was better to keep my feelings hidden, to stay in “silent mode.” But now that we’re about to enter our second year, I feel like I can’t keep it to myself anymore. Even if you don’t recognize me, even if it feels awkward, I just want you to know the truth.
+
+    I’ve always admired you not just because you’re smart, but because you’re kind, especially to your friends. You make things look so easy, and honestly, it feels like you’re on a level that’s hard to reach. Every time I look at you, I feel this strange mix of happiness and nervousness, like you’ve become my comfort even though we’ve never really talked.
+
+    I know it’s embarrassing to write this, and maybe it even feels silly. But I wouldn’t be doing this if I weren’t serious. When you smile, when you laugh, it’s enough to make my day. Just seeing you happy makes me happy too. Even if you don't know me, I’m proud of you, proud of the person you are, proud of the little things you do that inspire me without you even realizing it.
+
+    During this semester break, I hope you’re enjoying yourself. And okay, I’ll admit I hope you don’t have a girlfriend or anyone you’re courting right now. Stay single forever… <span class="highlight">just kidding!</span> But really, I hope this letter makes you smile, even just a little.
+
+    Thank you for everything you’ve unknowingly done for me. You’ve made me laugh, you’ve inspired me to study harder, and you’ve given me a reason to push myself even when I feel lazy. I tell myself that if I want to reach you, I need to keep up, not just for you but for myself too.
+
+    I’m shy but I’m writing this because I want you to know what’s been in my heart all this time. Maybe you’ll never know who I am, maybe this will just be a secret floating in the air, but at least now you know that someone out there has been silently cheering for you, admiring you, and finding happiness just by seeing you be yourself.</div>
+  </div>
+
+  <!-- Back Button pointing to index.html -->
+  <a href="index.html" class="btn-back">
+    <span>←</span> Return Home
+  </a>
+
+  <script>
+    // Falling Petals System matching the landing page
+    function createFlower() {
+      const flower = document.createElement("div");
+      flower.className = "flower";
+      
+      const petals = ["🌸", "✨", "🌺"];
+      flower.innerHTML = petals[Math.floor(Math.random() * petals.length)];
+      
+      flower.style.left = Math.random() * 100 + "vw";
+      
+      const duration = 5 + Math.random() * 5;
+      flower.style.animationDuration = duration + "s";
+      
+      document.body.appendChild(flower);
+      
+      setTimeout(() => {
+        flower.remove();
+      }, duration * 1000);
+    }
+
+    setInterval(createFlower, 500);
+  </script>
+</body>
+</html>
